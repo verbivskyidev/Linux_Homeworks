@@ -1,0 +1,67 @@
+    1  ls -al
+    2  cd '/c/Users/ICH/Desktop/Материалы с лекций/Projects'
+    3  mkdir gitbash
+    4  cd gitbash
+    5  explorer .
+    6  pwd -W
+    7  nano song.txt
+    8  ды -фд
+    9  ls -al
+   10  git init
+   11  ls -al
+   12  git config --global user.name "Viktor"
+   13  git config --global -l
+   14  git config --global user.email "verbivskyi.dev@gmail.com"
+   15  git config --global -l
+   16  git status
+   17  git add .
+   18  git add song.txt
+   19  git commit -m "Initial commit"
+   20  ls -al .git
+   21  ls -la
+   22  git log
+   23  nano song.txt 
+   24  git status
+   25  git commit -am "Add 8 lines in song.txt"
+   26  git log
+   27  git push
+   28  git remove -v
+   29  git remote add origin git@github.com:verbivskyidev/gitbash.git
+   30  git remote -v
+   31  git status
+   32  git push -u origin main
+   33  git log
+   34  clear
+   35  mkdir git_intro
+   36  cd git_intro/
+   37  git init
+   38  ls -al
+   39  git add 009.jpg
+   40  git commit -m "Add photo"
+   41  git branch -M main
+   42  git remote add origin git@github.com:verbivskyidev/git_intro.git
+   43  git push -u origin main
+   44  git init
+   45  git checkout -b gitignore
+   46  curl -O https://raw.githubusercontent.com/aliaskov/bashscripts/master/.gitignore
+   47  git add .gitignore
+   48  git remote add origin git@github.com:verbivskyidev/git-branch.git
+   49  git push -u origin gitignore
+   50  git commit -m "Add .gitignore"
+   51  git remote add origin git@github.com:verbivskyidev/git-branch
+   52  git push -u origin gitignore
+   53  clear
+   54  git clone git@github.com:verbivskyidev/git_l_12.git
+   55  cd git_l_12.git
+   56  cd git_l_12
+   57  git checkout -b feature
+   58  echo "This is a new feature" >> README.md
+   59  echo "temp/" >> .gitignore
+   60  git add .
+   61  git commit -m "Initial feature work"
+   62  git commit --amend -m "Initial feature work ammend"
+   63  git push -u origin feature
+   64  git checkout main
+   65  git status
+   66  git merge feature
+   67  history > history.txt
